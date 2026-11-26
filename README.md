@@ -19,28 +19,10 @@
 
 <h2 align="center">доказательства что я крутой</h2>
 <p align="center">
-  <picture>
-    <source
-      srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=hhhannahmmmontana&show_icons=true&theme=radical&bg_color=00000000&hide_border=true&layout=compact&locale=ru&custom_title=Язычки&card_width=400"
-      media="(prefers-color-scheme: dark)"
-    />
-    <source
-      srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=hhhannahmmmontana&show_icons=true&bg_color=00000000&hide_border=true&layout=compact&locale=ru&custom_title=Язычки&card_width=400"
-      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-    />
-    <img height=180 src="https://github-stats-extended.vercel.app/api/top-langs/?username=hhhannahmmmontana&show_icons=true&bg_color=00000000&hide_border=true&locale=ru&custom_title=Язычки&card_width=400" />
-  </picture>
-  <picture>
-    <source
-      srcset="https://github-stats-extended.vercel.app/api?username=hhhannahmmmontana&show_icons=true&theme=radical&bg_color=00000000&hide_border=true&custom_title=Статы&locale=ru&card_width=400"
-      media="(prefers-color-scheme: dark)"
-    />
-    <source
-      srcset="https://github-stats-extended.vercel.app/api?username=hhhannahmmmontana&show_icons=true&bg_color=00000000&hide_border=true&custom_title=Статы&locale=ru&card_width=400"
-      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-    />
-    <img height=180 src="https://github-stats-extended.vercel.app.vercel.app/api?username=hhhannahmmmontana&show_icons=true&bg_color=00000000&hide_border=true&custom_title=Статы&locale=ru&card_width=400" />
-  </picture>
+  <a href="https://github.com/hhhannahmmmontana#gh-dark-mode-only"><img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=hhhannahmmmontana&theme=radical&bg_color=00000000&hide_border=true&layout=compact&locale=ru&custom_title=Язычки&card_width=400#gh-dark-mode-only"/></a>
+  <a href="https://github.com/hhhannahmmmontana#gh-light-mode-only"><img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=hhhannahmmmontana&bg_color=00000000&hide_border=true&layout=compact&locale=ru&custom_title=Язычки&card_width=400#gh-light-mode-only"/></a>
+  <a href="https://github.com/hhhannahmmmontana#gh-dark-mode-only"><img height="180" src="https://github-stats-extended.vercel.app/api?username=hhhannahmmmontana&show_icons=true&theme=radical&bg_color=00000000&hide_border=true&custom_title=Статы&locale=ru&card_width=400#gh-dark-mode-only"/></a>
+  <a href="https://github.com/hhhannahmmmontana#gh-light-mode-only"><img height="180" src="https://github-stats-extended.vercel.app/api?username=hhhannahmmmontana&show_icons=true&bg_color=00000000&hide_border=true&custom_title=Статы&locale=ru&card_width=400#gh-light-mode-only"/></a>
 </p>
 
 <h2 align="center">чем я пользовался больше 15 минут</h2>
